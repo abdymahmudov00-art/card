@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+/* ///////////...........///////////////................////////////////////............../////////////// */
+#cards {
+  padding: 20px 0;
+}
+
+select {
+  border: none;
+  font-size: 18px;
+}
+.sectors {
+  display: flex;
+  gap: 20px;
+}
+.sectors h1 {
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+.block {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 20px;
+}
+.card {
+  width: 380px;
+  border-radius: 0px 0px 10px 11px;
+  background: rgba(243, 243, 243, 1);
+  position: relative;
+}
+.card_img {
+  display: flex;
+}
+.card_like {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  padding: 30px;
+}
+.card_like h1 {
+  background: rgb(255, 0, 0);
+  border-radius: 10px;
+  width: 78px;
+  height: 39px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 200;
+  font-family: Montserrat;
+}
+
+.card_info {
+  text-align: start;
+  padding: 30px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card_info .data {
+  display: flex;
+  align-items: end;
+  gap: 20px;
+}
+.data .line {
+  background: rgba(110, 187, 211, 1);
+  width: 4px;
+  height: 26px;
+}
+.data p {
+  font-style: Montserrat;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.card_text button {
+  width: 100%;
+  height: 65px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  background: rgba(110, 187, 211, 1);
+  color: white;
+  border-radius: 0px 0px 10px 10px;
+}
+
+.card_text button:focus {
+  background: #000;
+}
+/* //////////////////...........//////////////.........///////// */
+
+.sleid1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+}
+.sleid1 .button_1 {
+  background: rgb(215, 214, 214);
+  border: black;
+  width: 380px;
+  height: 65px;
+  top: 1482px;
+  left: 530px;
+  opacity: 1;
+  border-radius: 10px;
+  border-width: 1px;
+}
+.button_mini1 {
+  border: none;
+  width: 59px;
+  height: 59px;
+  background: rgba(110, 187, 211, 1);
+}
+/* /////////////////////...............//////////////............... */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1180px;
+  height: 312px;
+  background: rgba(31, 32, 33, 1);
+  padding: 30px 70px;
+}
+.contackt h1 {
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 100%;
+  padding: 0px 0px 20px;
+  color: rgba(255, 255, 255, 1);
+}
+.contackt h3 {
+  font-family: sans-serif;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 1);
+}
+.email p {
+  color: rgba(255, 255, 255, 1);
+  padding: 20px;
+}
+.Email {
+  width: 300px;
+  height: 65px;
+  border-radius: 10px;
+  padding: 20px 20px 20px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+.button_2 {
+  width: 250px;
+  height: 65px;
+  border-radius: 10px;
+  margin-left: 15px;
+  background: rgba(110, 187, 211, 1);
+  color: rgba(255, 255, 255, 1);
+  border: none;
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+}
+.checkbox input {
+  width: 20px;
+  height: 20px;
+}
+
+/* /// header ///...........///////........../////////......../////......../////// */
+#header {
+  background-image: url("./img/stephen-leonardi-Al9Cl-b7EFU-unsplash\ 1.png");
+  width: 100%;
+  height: 252px;
+  background-size: cover;
+}
+
+.header {
+  background: #0000008f;
+  width: 100%;
+  height: 252px;
+  padding: 30px 0px;
+}
+.logo {
+  width: 650px;
+  display: flex;
+  justify-content: space-between;
+  gap: 120px;
+}
+.logo nav {
+  width: 100%;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.globale {
+  width: 100%;
+  display: flex;
+  color: white;
+  justify-content: space-between;
+}
+.logo nav a {
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+}
+.count_cats {
+  color: rgba(255, 255, 255, 1);
+  margin-top: 50px;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 38px;
+}
+.phone p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  color: rgba(255, 255, 255, 1);
+}
+.phone {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+/* ////////////...........//////////........//////......////////........///////......////.... */
